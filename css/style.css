@@ -1,0 +1,93 @@
+@font-face {
+    font-family: "Hard_Rock";
+    src: url("../fonts/HARD_ROCK.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Rocknroll";
+    src: url("../fonts/rocknroll_typo_crazy.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "The_dark";
+    src: url("../fonts/TheDark.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body {
+    background-image: repeating-linear-gradient(
+        120deg, 
+        black 0%,
+        black 25%,
+        red 25%, 
+        red 50%
+        );
+    min-height: 100vh;
+    
+}
+
+.nav-link{
+    font-family: The_dark;
+    font-size: 1.4rem;
+    color: red;
+    white-space: nowrap;
+}
+
+nav{
+    width: fit-content !important;
+}
+
+#carouselExample{
+    width: 80% !important;
+    margin: 0 auto;
+}
+
+.membres{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: The_dark;
+    margin-top: 50px;
+}
+
+.membres__a{
+    display: flex;
+    justify-content: center;
+}
+
+.membres__b{
+    width: 100%;
+    aspect-ratio: 4 / 5; 
+    object-fit: cover;
+    object-position: top;
+    border: 7px solid white;
+    padding: 0 !important;
+    margin: 0 3px !important;
+    height: auto;
+}
+
+.membres__a p{
+    color: white;
+    font-family: HardRock;
+}
+
+.card a{
+    font-family: Rocknroll;
+    font-size: 1.4rem;
+}
+
+.card h5{
+    color: red;
+}
+
+.card{
+    margin: 20px 0;
+}
+
